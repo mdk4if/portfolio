@@ -1,9 +1,8 @@
-// Update this file with your own profile, skills, and real project links.
 export const PROFILE = {
   name: "Mohammad Kaif",
   role: "React Developer",
   tagline:
-    "Computer applications graduate building fast, clean interfaces with React, TypeScript and Next.js.",
+    "Computer applications graduate building fast, clean interfaces with HTML, CSS, JS and React, .",
   github: "https://github.com/mdk4if",
 };
 
@@ -25,7 +24,7 @@ export const PROJECTS = [
     color: "rose",
     desc: "Small React portfolio to display my projects and skills.",
     stack: ["React", "TypeScript"],
-    link: PROFILE.github,
+    link: "https://mdk4if.github.io/portfolio/",
   },
   {
     title: "Calculator",
