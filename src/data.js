@@ -2,7 +2,7 @@ export const PROFILE = {
   name: "Mohammad Kaif",
   role: "React Developer",
   tagline:
-    "Computer applications graduate building fast, clean interfaces with HTML, CSS, JS and React, .",
+    "Computer applications graduate building fast, clean interfaces with HTML, CSS, JS and React .",
   github: "https://github.com/mdk4if",
 };
 
